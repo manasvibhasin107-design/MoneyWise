@@ -1,0 +1,20 @@
+DATE,expense month,CATEGORY,AMOUNT,TOtal exp,PAYMENT METHOD,USER ID,Selected Months,Budget,total expense
+"10/3/2025, 12:00:00 AM",10,travel,510,10220,card,manasvibhasin107@gmail.co,Febuary->2,5000,17
+"9/17/2025, 12:00:00 AM",9,food,,10220,"upi
+",manasvibhasin107@gmail.co,March ->3,,17
+"9/24/2025, 12:00:00 AM",9,travel,800,10220,cash,manasvibhasin107@gmail.co,April->4,,17
+"9/29/2025, 12:00:00 AM",9,stationary,560,10220,card,manasvibhasin107@gmail.co,May->5,,17
+"10/3/2025, 12:00:00 AM",10,food,200,10220,cash,manasvibhasin107@gmail.co,June->6,,17
+"10/3/2025, 12:00:00 AM",10,food,500,10220,,manasvibhasin107@gmail.co,July->7,,17
+"10/3/2025, 12:00:00 AM",10,movie,800,10220,,manasvibhasin107@gmail.co,August->8,,17
+"10/4/2025, 12:00:00 AM",10,travel,200,10220,,manasvibhasin107@gmail.co,September->9,,17
+"10/6/2025, 12:00:00 AM",10,grocery,150,10220,,manasvibhasin107@gmail.co,October->10,,17
+"9/9/2025, 12:00:00 AM",9,medicine,600,10220,,manasvibhasin107@gmail.co,November->11,,17
+"9/5/2025, 12:00:00 AM",9,medicine,280,10220,,manasvibhasin107@gmail.co,December->12,,17
+"10/12/2025, 12:00:00 AM",10,shopping,120,10220,,manasvibhasin107@gmail.co,,,17
+"10/28/2025, 12:00:00 AM",10,shopping,2000,10220,,sdhauni48@gmail.com,,,17
+"10/29/2025, 12:00:00 AM",10,food,600,10220,,sdhauni48@gmail.com,,,17
+"10/30/2025, 12:00:00 AM",10,dance fee,500,10220,,sdhauni48@gmail.com,,,17
+"10/29/2025, 12:00:00 AM",10,food,500,10220,,manasvibhasin107@gmail.com,,,17
+"10/23/2025, 12:00:00 AM",10,travel,1200,10220,,manasvibhasin107@gmail.com,,,17
+"10/15/2025, 12:00:00 AM",10,stationary,700,10220,,manasvibhasin107@gmail.com,,,17
